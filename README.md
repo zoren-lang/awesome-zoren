@@ -30,5 +30,12 @@ Python-like simplicity and native speed, founded by [Pradeep Bairwa](https://git
 ## Talks and posts
 *Your post could live here.* Wrote about Zoren? Open a PR.
 
-## Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md). Real links only, one line description, no self-promotion spam.
+## 🤝 Contributing — feel free, through everything
+
+**Feel free to contribute through everything — PRs, feedback, issues, discussions, examples, and docs. Every contribution counts, big or small: a typo fix, a bug report, an idea, or a whole new feature.**
+
+- 🔀 **PRs:** add your Zoren project, post, talk, or tool here — see [CONTRIBUTING.md](CONTRIBUTING.md). Real links only, one line description, no self-promotion spam.
+- 🐛 **Issues:** dead link or missing resource? [Open an issue](https://github.com/zoren-lang/awesome-zoren/issues).
+- 💬 **Feedback & discussions:** [Discussions](https://github.com/zoren-lang/zoren/discussions).
+- 📚 **Examples:** built something? Add it to [examples](https://github.com/zoren-lang/examples) too.
+- 📖 **Docs:** help improve the [Zoren docs](https://github.com/zoren-lang/zoren).
